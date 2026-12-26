@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #10101e;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+
+.main_box {
+    width: 90%;
+    max-width: 650px;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Heading */
+
+.heading {
+    margin-bottom: 30px;
+}
+
+.head_text {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.heading p {
+    color: #a5a3bc;
+    letter-spacing: 2px;
+}
+
+/* Statistics */
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.stat {
+    background-color: #242238;
+    padding: 15px;
+    border-radius: 12px;
+    flex: 1;
+    color: #b3aecb;
+}
+
+.stat span {
+    display: block;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    margin-top: 8px;
+}
+
+/* Game board */
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    max-width: 420px;
+    margin: 25px auto;
+}
+
+/* Memory cards */
+
+.card {
+    width: 100%;
+    aspect-ratio: 1;
+    background-color: #5542a8;
+    color: white;
+    font-size: 28px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.card:hover {
+    background-color: #7059cc;
+    transform: scale(1.04);
+}
+
+/* Revealed cards */
+
+.flipped {
+    background-color: #374151;
+}
+
+/* Successfully matched cards */
+
+.matched {
+    background-color: #16a34a;
+    cursor: default;
+}
+
+.matched:hover {
+    background-color: #16a34a;
+    transform: none;
+}
+
+/* Start and restart button */
+
+#start {
+    background-color: #7c3aed;
+    color: white;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#start:hover {
+    background-color: #9333ea;
+}
+#start:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+/* Game messages */
+
+#message {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 480px) {
+    .main_box {
+        padding: 15px;
+    }
+
+    .head_text {
+        font-size: 24px;
+    }
+
+    .stats {
+        gap: 8px;
+    }
+
+    .stat {
+        padding: 10px;
+    }
+
+    .card {
+        font-size: 22px;
+    }
+}
